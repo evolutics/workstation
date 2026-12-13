@@ -118,7 +118,6 @@ in {
         skaffold
         texliveMedium
         tilt
-        variety
 
         # Font families:
         fira
